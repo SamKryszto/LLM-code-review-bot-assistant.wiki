@@ -14,7 +14,11 @@ Le projet consiste à développer un chat-bot basé sur des grands modèles de l
 4. Évaluer l'impact de l'agent sur l'amélioration de la qualité des commentaires de la revue de code.
 
 
-### Contexte et motivation
+### Contexte
+
+Ce projet est réalisé par des étudiants de l'Université de Technologie Supérieure (ETS) dans le cadre d'un Projet de Fin d'Études (PFE) à la session Hiver 2024. 
+
+### Motivation
 
 La revue de code est une pratique essentielle dans le processus de développement logiciel, visant à améliorer la qualité, la maintenabilité et la sécurité du code. Cependant, les défis tels que la pertinence des commentaires et les contraintes de délais peuvent entraîner un environnement hostile au sein de l'équipe de développement. Pour remédier à ces difficultés, ce projet propose de développer un bot basé sur les grands modèles de langage comme ChatGPT pour fournir des commentaires plus utiles et compréhensibles aux développeurs. En intégrant cet agent dans l'outil de revue de code de Github, le projet vise à améliorer la qualité globale des commentaires de la revue de code et à favoriser un environnement de travail collaboratif et constructif au sein de l'équipe de développement.
 
@@ -28,7 +32,7 @@ La revue de code est une pratique essentielle dans le processus de développemen
 [lien vers les outils technologiques](https://github.com/SamKryszto/LLM-code-review-bot-assistant/wiki/Outils-technologiques)
 
 ### 3. Modules LLM
-[lien vers Modules LLM](https://github.com/SamKryszto/LLM-code-review-bot-assistant/wiki/Outils-technologiques)
+[lien vers les modules LLM](https://github.com/SamKryszto/LLM-code-review-bot-assistant/wiki/Outils-technologiques)
 
 
 
