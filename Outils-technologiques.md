@@ -1,0 +1,26 @@
+## Outils
+
+### Docker
+
+Docker est une plateforme de virtualisation légère permettant de créer, distribuer et exécuter des applications dans des conteneurs logiciels.
+
+Dans le projet, Docker est utilisé pour créer une image contenant l'environnement Python nécessaire pour exécuter l'application, en installant les dépendances et en configurant le service. Cette image est ensuite utilisée pour créer des conteneurs dans lesquels l'application est exécutée de manière isolée et portable sur n'importe quel système compatible Docker.
+
+### CUDA Tools
+
+CUDA (Compute Unified Device Architecture) est une plateforme de calcul parallèle développée par NVIDIA. Elle permet d'utiliser la puissance de calcul des GPU NVIDIA pour accélérer les calculs parallèles dans divers domaines tels que l'apprentissage profond, la simulation physique, la science des données, etc.
+
+Pour installer CUDA Toolkit, suivez ces étapes :
+
+1. Rendez-vous sur le site officiel de NVIDIA et téléchargez la version appropriée du CUDA Toolkit en fonction de votre système d'exploitation et de votre GPU.
+2. Suivez les instructions d'installation fournies dans la documentation de CUDA Toolkit pour votre système d'exploitation.
+3. Une fois l'installation terminée, vérifiez que CUDA est correctement configuré en exécutant une commande comme nvcc --version dans votre terminal.
+
+### Pipeline CI
+
+Notre pipeline CI (Continuous Integration) s'exécute à chaque push sur la branche principale (main) ou à chaque pull request vers cette branche. Le pipeline utilise GitHub Actions pour exécuter plusieurs étapes :
+
+1. Installation de Miniconda pour gérer les dépendances Python.
+2. Linting du code Python avec Flake8 pour assurer la conformité aux normes de codage.
+3. Exécution des tests unitaires avec Pytest pour vérifier le bon fonctionnement de l'application.
+4. Construction et publication d'une image Docker sur DockerHub, avec des tags correspondant à la dernière version de la branche principale et à la version spécifique de la validation effectuée.
