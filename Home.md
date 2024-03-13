@@ -16,7 +16,7 @@ Le projet consiste à développer un chat-bot basé sur des grands modèles de l
 
 ### Contexte
 
-Ce projet est réalisé par des étudiants de l'Université de Technologie Supérieure (ETS) dans le cadre d'un Projet de Fin d'Études (PFE) à la session Hiver 2024. 
+Ce projet est réalisé par des étudiants de l'Université de Technologie Supérieure (ETS) dans le cadre d'un Projet de Fin d'Études (PFE) à la session Hiver 2024. Le projet a déjà été entamé la session précédente (structure de code et LLM de base fourni), mais l'application n'était pas fonctionelle.
 
 ### Motivation
 
