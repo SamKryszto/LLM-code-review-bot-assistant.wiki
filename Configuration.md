@@ -13,7 +13,7 @@ docker build -t llm-bot --file Dockerfile .
 Ensuite, vous devez exécuter votre image dans un conteneur. Vous pouvez le faire avec la commande :
 
 ```
-docker run -v -v C:\Users\youruser\Documents\LOG795\models:\models --env-file .env --gpus all -p 80:80  llm-bot
+docker run -v C:\Users\youruser\Documents\LOG795\models:\models --env-file .env --gpus all -p 80:80  llm-bot
 ```
 
 Lorsque le conteneur est en exécution, il faut lancer le chargement du LLM avec la requête HTTP ```127.0.0.1/premierdem```.
