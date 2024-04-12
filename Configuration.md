@@ -31,6 +31,8 @@ Pour faire fonctionner l'extension, il suffit de fournir un Personnal Access Tok
 
 Il faut ensuite appuyer sur l'icone du Bot dans la boîte de commentaire pour activer la requête au LLM, Le LLM enverra alors une réponse dans une boîte connexe à la boîte de commentaire.
 
+TODO : pas oublier de s'assurer que la version de l'extension dans la barre d'outils est celle du devmode et pas celle du chrome web store
+
 ## Utilisation du GPU
 
 Nous avons testé l'utilisation du LLM sur le CPU et sur le GPU d'un des ordinateurs de développement.
