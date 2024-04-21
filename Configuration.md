@@ -1,8 +1,12 @@
 # Configuration de l'environnement
 
-## Démarrage du LLM
+Voici une vidéo montrant toutes les étapes à exécuter pour utiliser l'outil. Il y a également des instructions écrites détaillant les principales étapes de l'utilisation de l'outil en dessous de celle-ci.
 
-our faire fonctionner le LLM de l'extension, nous avons besoin d'être capable d'exécuter des conteneurs Docker. Vous pouvez utilisé Docker desktop : https://www.docker.com/products/docker-desktop/ .
+TODO : RAJOUTER LIEN DE VIDEO ICI
+
+## Démarrage du serveur
+
+Pour faire fonctionner le LLM de l'extension, nous avons besoin d'être capable d'exécuter des conteneurs Docker. Vous pouvez utiliser Docker desktop : https://www.docker.com/products/docker-desktop/ .
 
 Vous devez build l'image avec la commande : 
 
@@ -13,25 +17,32 @@ docker build -t llm-bot --file Dockerfile .
 Ensuite, vous devez exécuter votre image dans un conteneur. Vous pouvez le faire avec la commande :
 
 ```
-docker run -v C:\Users\youruser\Documents\LOG795\models:\models --env-file .env --gpus all -p 80:80  llm-bot
+docker run -v ./models:/models --gpus all -p 80:80  llm-bot
 ```
 
-Lorsque le conteneur est en exécution, il faut lancer le chargement du LLM avec la requête HTTP ```127.0.0.1/premierdem```.
-Le LLM est opérationnel et peut recevoir les requêtes de l'extension. 
+Lorsque le conteneur est en exécution, il faut tout d'abord charger un LLM, ce qui est fait par le biais des options de l'extension.
 
 ## Utilisation de l'extension Chrome
 
-Il est possible de télécharger l'extension Chrome directement sur le Chrome Web Store ou de l'importer manuellement dans les extensions du fureteur Chrome en activant le mode développeur.
+Pour l'instant, il faut charger l'extension du projet lui-même, en suivant les étapes suivantes :
+- Sur google chrome, aller dans Extensions> Manage extensions
+- activer devmode
+- Cliquer sur load unpacked
+- Naviguer jusque dans le dossier src du projet et sélectionner ce dossier
+- Rafraichir l'extension pour faire bonne mesure
+- Épingler l'extension à la barre de tâches
 
-Par défaut, l'extension est activée et est utilisable sur les pages de Pull Request de GitHub. Les paramètres peuvent être modifiés dans l'onglet `Settings`.
+L'extension est utilisable sur les pages de Pull Request de GitHub. Les paramètres peuvent être modifiés dans les options de l'extension.
 
-L'extension nécessite un Personnal Access Token (GitHub) pour lire les répertoires GitHub et transmettre l'information nécessaire au LLM. 
+L'extension nécessite un Personnal Access Token de GitHub pour lire les répertoires GitHub et transmettre l'information nécessaire au LLM. 
 
-Pour faire fonctionner l'extension, il suffit de fournir un Personnal Access Token et d'écrire un commentaire dans le champ désigné pour la Pull Request en question.
+Il est également nécessaire de fournir à l'extension un access token de Hugging Face avec des write permissions et d'accepter les conditions d'utilisation pour les gated LLMs (par exemple, google/gemma-2b-it).
+
+Avant de pouvoir utiliser l'extension, il faut builder une image du conteneur roulant le serveur du LLM à partir du Dockerfile du projet, puis faire rouler ledit serveur (voir "Démarrage du serveur", plus haut).
+
+Ensuite, il faut charger un LLM dans le serveur avec la dropdown list "Hugging Face LLM" dans les options de l'extension.
 
 Il faut ensuite appuyer sur l'icone du Bot dans la boîte de commentaire pour activer la requête au LLM, Le LLM enverra alors une réponse dans une boîte connexe à la boîte de commentaire.
-
-TODO : pas oublier de s'assurer que la version de l'extension dans la barre d'outils est celle du devmode et pas celle du chrome web store
 
 ## Utilisation du GPU
 
