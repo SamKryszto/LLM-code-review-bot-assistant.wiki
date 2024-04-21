@@ -17,7 +17,7 @@ docker build -t llm-bot --file Dockerfile .
 Ensuite, vous devez exécuter votre image dans un conteneur. Vous pouvez le faire avec la commande :
 
 ```
-docker run -v ./models:/models --gpus all -p 80:80  llm-bot
+docker run -v ./models:/models --gpus all -p 80:80 llm-bot
 ```
 
 Lorsque le conteneur est en exécution, il faut tout d'abord charger un LLM, ce qui est fait par le biais des options de l'extension.
