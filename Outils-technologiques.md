@@ -22,7 +22,13 @@ Hugging Face Transformers est une bibliothèque open-source populaire qui fourni
 
 ### Pipeline CI/CD
 
-Notre pipeline CI (Continuous Integration) CD (continuous deployment) s'exécute à chaque push sur la branche principale (main) ou à chaque pull request vers cette branche. Le pipeline utilise GitHub Actions pour exécuter plusieurs étapes :
+Notre pipeline CI (Continuous Integration) CD (continuous deployment) s'exécute à chaque push sur la branche principale (main) ou à chaque pull request vers cette branche. Le fichier ```.github/workflows/build-test-app.yml``` contient le workflow pipeline CI/CD. Le pipeline a pour but de faire du linting, exécuter des tests et créer et publier l'image Docker vers DockerHub. Si vous désirez l'utiliser, vous devez éditer le fichier et ajouter quelques attributs manquants. On suggère fortement que vous gardiez votre nom d'utilisateur et votre mot de passe dans des Github Secrets et que vous les réutilisiez comme des variables. Assurez-vous que le workflow est activé dans le tab Actions.
+
+Le répertoire tests ne contient aucuns tests, mais la librairie Pytest qui est utilisé détecte automatiquement les tests dans ce répertoire et les exécutent donc vous avez juste à ajouter des tests dans ce répertoire.
+
+Pour plus d'informations sur les actions utilisées, veuillez consulter leurs documentations dans le GitHub Marketplace.
+
+Le pipeline utilise GitHub Actions pour exécuter plusieurs étapes :
 
 1. Installation de Miniconda pour gérer les dépendances Python.
 2. Linting du code Python avec Flake8 pour assurer la conformité aux normes de codage.
