@@ -31,8 +31,6 @@ La revue de code est une pratique essentielle dans le processus de développemen
 ### 2. Outils technologiques
 [lien vers les outils technologiques](https://github.com/SamKryszto/LLM-code-review-bot-assistant/wiki/Outils-technologiques)
 
-### 3. Modules LLM
-[lien vers les modules LLM](https://github.com/SamKryszto/LLM-code-review-bot-assistant/wiki/LLM)
 
 
 
