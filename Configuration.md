@@ -49,6 +49,10 @@ Il faut ensuite appuyer sur l'icone du Bot dans la boîte de commentaire pour ac
 
 ## Utilisation du GPU
 
+Si vous avez un GPU Nvidia, assurez-vous que le CUDA toolkit est installé sur votre ordinateur afin que l'application utilise les ressources de votre GPU de façon optimale.
+
+[Lien vers le guide d'installation du CUDA toolkit](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html)
+
 Nous avons testé l'utilisation du LLM sur le CPU et sur le GPU d'un des ordinateurs de développement.
 
 Les composants utilisés sont les suivants:
@@ -58,7 +62,7 @@ Les composants utilisés sont les suivants:
 | Type de Traitement | Temps (minutes) | % de Performance Supplémentaire |
 |---------------------|-----------------|---------------------------------|
 | CPU                 |       10        |               -                 |
-| GPU (sans CUDA)     |        4        |            60.0%               |
-| GPU + CUDA          |        2        |            80.0%               |
+| GPU (sans CUDA toolkit)     |        4        |            60.0%               |
+| GPU + CUDA toolkit          |        2        |            80.0%               |
 
 On remarque que l'utilisation du GPU et de CUDA Tools est critique à l'obtention d'un temps de réponse raisonnable.
