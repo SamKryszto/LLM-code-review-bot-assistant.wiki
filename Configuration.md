@@ -2,7 +2,7 @@
 
 Voici une vidéo montrant toutes les étapes à exécuter pour utiliser l'outil. Il y a également des instructions écrites détaillant les principales étapes de l'utilisation de l'outil en dessous de celle-ci.
 
-[Lien vers la vidéo youtube](https://youtu.be/C_E6RMnsvy0)
+[Lien vers la vidéo YouTube](https://youtu.be/C_E6RMnsvy0)
 
 
 ## Démarrage du serveur
