@@ -23,6 +23,8 @@ docker run -v ./models:/models --gpus all -p 80:80 llm-bot
 
 Lorsque le conteneur est en exécution, il faut tout d'abord charger un LLM, ce qui est fait par le biais des options de l'extension.
 
+Une fois le LLM chargé, vous se
+
 ## Utilisation de l'extension Chrome
 
 Pour l'instant, il faut charger l'extension du projet lui-même, en suivant les étapes suivantes :
