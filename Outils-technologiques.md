@@ -16,11 +16,13 @@ Pour installer CUDA Toolkit, suivez ces étapes :
 2. Suivez les instructions d'installation fournies dans la documentation de CUDA Toolkit pour votre système d'exploitation.
 3. Une fois l'installation terminée, vérifiez que CUDA est correctement configuré en exécutant une commande comme nvcc --version dans votre terminal.
 
-### Pipeline CI
+### Pipeline CI/CD
 
-Notre pipeline CI (Continuous Integration) s'exécute à chaque push sur la branche principale (main) ou à chaque pull request vers cette branche. Le pipeline utilise GitHub Actions pour exécuter plusieurs étapes :
+Notre pipeline CI (Continuous Integration) CD (continuous deployment) s'exécute à chaque push sur la branche principale (main) ou à chaque pull request vers cette branche. Le pipeline utilise GitHub Actions pour exécuter plusieurs étapes :
 
 1. Installation de Miniconda pour gérer les dépendances Python.
 2. Linting du code Python avec Flake8 pour assurer la conformité aux normes de codage.
 3. Exécution des tests unitaires avec Pytest pour vérifier le bon fonctionnement de l'application.
 4. Construction et publication d'une image Docker sur DockerHub, avec des tags correspondant à la dernière version de la branche principale et à la version spécifique de la validation effectuée.
+5. Release check: Si un tag de release (version) est attaché au commit du pipeline, on passe à l’étape suivante.
+6. L’extension chrome est mise à jour automatiquement sur le Chrome Extension Store.
