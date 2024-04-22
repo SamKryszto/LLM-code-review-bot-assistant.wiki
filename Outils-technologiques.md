@@ -16,6 +16,10 @@ Pour installer CUDA Toolkit, suivez ces étapes :
 2. Suivez les instructions d'installation fournies dans la documentation de CUDA Toolkit pour votre système d'exploitation.
 3. Une fois l'installation terminée, vérifiez que CUDA est correctement configuré en exécutant une commande comme nvcc --version dans votre terminal.
 
+### Hugging Face Transformers
+
+Hugging Face Transformers est une bibliothèque open-source populaire qui fournit une interface simple et unifiée pour utiliser une grande variété de modèles de langage pré-entraînés, y compris des modèles pour la génération de texte, la classification, la traduction, etc.
+
 ### Pipeline CI/CD
 
 Notre pipeline CI (Continuous Integration) CD (continuous deployment) s'exécute à chaque push sur la branche principale (main) ou à chaque pull request vers cette branche. Le pipeline utilise GitHub Actions pour exécuter plusieurs étapes :
